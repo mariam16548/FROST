@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/frost_logo.svg" alt="FROST: Find Regions Of Substitution Tolerance" width="480">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/frost_logo_dark.svg">
+    <img src="docs/frost_logo_light.svg" alt="FROST: Find Regions Of Substitution Tolerance" width="600">
+  </picture>
 </p>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24490373.svg)](https://doi.org/10.5281/zenodo.24490373)
