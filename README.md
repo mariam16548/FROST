@@ -1,4 +1,6 @@
-# FROST: Find Regions Of Substitution Tolerance
+<p align="center">
+  <img src="docs/frost_logo.svg" alt="FROST: Find Regions Of Substitution Tolerance" width="480">
+</p>
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24490373.svg)](https://doi.org/10.5281/zenodo.24490373)
 
@@ -15,6 +17,10 @@ This is the code for:
 
 To cite the code itself, use
 [doi:10.5281/zenodo.24490373](https://doi.org/10.5281/zenodo.24490373).
+
+## View coldspots
+
+- Browse coldspots interactively at [PredictMD](https://predictmd.org/).
 
 ## Install
 
