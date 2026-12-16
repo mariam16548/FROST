@@ -14,9 +14,10 @@ BRCA1 coldspot, then applies it to any gene.
 
 This is the code for:
 
-> Benazouz M, Fayer S, McEwen AE, Stone J, Gupta P, Rubin AF, Mooney SD,
+> Benazouz M, McEwen AE, Fayer S, Stone J, Gupta P, Rubin AF, Mooney SD,
 > Fowler DM, Radivojac P, Starita LM. *Scalable identification of mutationally
-> tolerant regions in 1,336 disease-associated genes.* (2026)
+> tolerant regions in 1,336 disease-associated genes.* bioRxiv (2026).
+> [doi:10.64898/2026.12.04.770935](https://doi.org/10.64898/2026.12.04.770935)
 
 To cite the code itself, use
 [doi:10.5281/zenodo.24490373](https://doi.org/10.5281/zenodo.24490373).
