@@ -12,11 +12,15 @@ authors:
 preferred-citation:
   type: article
   title: "Scalable identification of mutationally tolerant regions in 1,336 disease-associated genes"
+  journal: bioRxiv
   year: 2026
+  month: 12
+  doi: 10.64898/2026.12.04.770935
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.04.770935v1"
   authors:
     - {family-names: Benazouz, given-names: Mariam}
-    - {family-names: Fayer, given-names: Shawn}
     - {family-names: McEwen, given-names: Abbye E.}
+    - {family-names: Fayer, given-names: Shawn}
     - {family-names: Stone, given-names: Jeremy}
     - {family-names: Gupta, given-names: Pankhuri}
     - {family-names: Rubin, given-names: Alan F.}
